@@ -1,4 +1,4 @@
-# E-commerce-Customer-Segmentation-System
+# E-commerce Customer Segmentation System
 
 An unsupervised machine learning project that segments e-commerce customers into meaningful groups based on their demographics, purchasing behaviour, and engagement patterns.
 
